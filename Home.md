@@ -1,6 +1,8 @@
 **# Welcome to the mtuq wiki!**
 
-From the README
+[README]
+
+Everything you see here is copied from the mtuq README. New pages
 
 # mtuq
 
