@@ -12,3 +12,5 @@ Issues:
 * mtuq (links to issue tracker)
 * pysep
 * specfem3d
+
+[[How to run mtuq on CIRCE]]
