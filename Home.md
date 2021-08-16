@@ -9,8 +9,9 @@ Developers Guide:
 * [[Installing on CIRCE]]
 
 Issues:
-* mtuq (links to issue tracker)
-* pysep
+* [[fk]]
+* pyrep
+* mtuq 
 * specfem3d
 
 [[How to run mtuq on CIRCE]]
